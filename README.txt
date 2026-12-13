@@ -1,0 +1,1 @@
+Ekstrak ZIP di Files iPhone. Upload seluruh isi folder ke hosting HTTPS statis (misalnya GitHub Pages). Buka URL hosting di Safari > Bagikan > Tambah ke Layar Utama. Tidak perlu API. Riwayat tersimpan lokal di browser.
